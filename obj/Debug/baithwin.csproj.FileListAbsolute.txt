@@ -1,0 +1,14 @@
+D:\New folder (2)\baithwin\baithwin\bin\Debug\baithwin.exe.config
+D:\New folder (2)\baithwin\baithwin\bin\Debug\baithwin.exe
+D:\New folder (2)\baithwin\baithwin\bin\Debug\baithwin.pdb
+D:\New folder (2)\baithwin\baithwin\obj\Debug\baithwin.csproj.AssemblyReference.cache
+D:\New folder (2)\baithwin\baithwin\obj\Debug\baithwin.Form1.resources
+D:\New folder (2)\baithwin\baithwin\obj\Debug\baithwin.Properties.Resources.resources
+D:\New folder (2)\baithwin\baithwin\obj\Debug\baithwin.csproj.GenerateResource.cache
+D:\New folder (2)\baithwin\baithwin\obj\Debug\baithwin.csproj.CoreCompileInputs.cache
+D:\New folder (2)\baithwin\baithwin\obj\Debug\baithwin.exe
+D:\New folder (2)\baithwin\baithwin\obj\Debug\baithwin.pdb
+D:\New folder (2)\baithwin\baithwin\obj\Debug\baithwin.exe.config
+D:\New folder (2)\baithwin\baithwin\obj\Debug\baithwin.Res.resources
+D:\New folder (2)\baithwin\baithwin\obj\Debug\baithwin.QLSV.resources
+D:\New folder (2)\baithwin\baithwin\obj\Debug\baithwin.QLLH.resources

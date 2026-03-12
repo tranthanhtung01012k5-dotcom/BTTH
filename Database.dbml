@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?><Database Name="QLSV" Class="DatabaseDataContext" xmlns="http://schemas.microsoft.com/linqtosql/dbml/2007">
+  <Connection Mode="AppSettings" ConnectionString="Data Source=LAPTOP-FH15QR4R;Initial Catalog=QLSV;User ID=sa;Trust Server Certificate=True" SettingsObjectName="baithwin.Properties.Settings" SettingsPropertyName="QLSVConnectionString" Provider="System.Data.SqlClient" />
+  <Table Name="dbo.lophp" Member="lophps">
+    <Type Name="lophp">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="ma_lop" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="ho_ten_lop" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="so_sv" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="khoa" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Association Name="lophp_sinhvien" Member="sinhviens" ThisKey="id" OtherKey="id_lop_hp" Type="sinhvien" />
+    </Type>
+  </Table>
+  <Table Name="dbo.sinhvien" Member="sinhviens">
+    <Type Name="sinhvien">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="ma_sv" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="ho_ten_sv" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="id_lop_hp" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="diem_hp" Type="System.String" DbType="NVarChar(1000) NOT NULL" CanBeNull="false" />
+      <Association Name="lophp_sinhvien" Member="lophp" ThisKey="id_lop_hp" OtherKey="id" Type="lophp" IsForeignKey="true" DeleteRule="CASCADE" DeleteOnNull="true" />
+    </Type>
+  </Table>
+</Database>

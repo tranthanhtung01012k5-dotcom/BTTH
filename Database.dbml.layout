@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 11, 8.5" name="Database">
+  <DataContextMoniker Name="/DatabaseDataContext" />
+  <nestedChildShapes>
+    <classShape Id="55418af1-4d29-4ea3-b797-8e0c259b64fa" absoluteBounds="0.75, 0.875, 2, 1.7708968098958331">
+      <DataClassMoniker Name="/DatabaseDataContext/lophp" />
+      <nestedChildShapes>
+        <elementListCompartment Id="e8e4f886-0a7c-428c-b81e-8dff2331f53b" absoluteBounds="0.765, 1.335, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="34b24fc9-f6ba-4250-bdbb-fa6b9af53058" absoluteBounds="3.5, 0.875, 2, 1.7708968098958331">
+      <DataClassMoniker Name="/DatabaseDataContext/sinhvien" />
+      <nestedChildShapes>
+        <elementListCompartment Id="1c5c6849-bf66-4e8f-9be2-8b5b7cbe3f8c" absoluteBounds="3.515, 1.335, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(2.75 : 1.76044840494792); (3.5 : 1.76044840494792)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DatabaseDataContext/lophp/lophp_sinhvien" />
+      <nodes>
+        <classShapeMoniker Id="55418af1-4d29-4ea3-b797-8e0c259b64fa" />
+        <classShapeMoniker Id="34b24fc9-f6ba-4250-bdbb-fa6b9af53058" />
+      </nodes>
+    </associationConnector>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>
